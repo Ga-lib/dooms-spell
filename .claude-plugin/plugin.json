@@ -1,0 +1,22 @@
+{
+  "name": "dooms-spell",
+  "version": "1.0.0",
+  "description": "Design skill: style choice, principles, colour, type, grids, UI, accessibility, logos, branding and social sizes.",
+  "author": {
+    "name": "Wakib Jahan Galib",
+    "url": "https://github.com/Ga-lib"
+  },
+  "homepage": "https://github.com/Ga-lib/dooms-spell",
+  "repository": "https://github.com/Ga-lib/dooms-spell",
+  "license": "MIT",
+  "keywords": [
+    "design",
+    "ui",
+    "ux",
+    "branding",
+    "typography",
+    "color",
+    "logo",
+    "skill"
+  ]
+}
