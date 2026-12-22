@@ -261,6 +261,30 @@ Fonts seen in 2026 social posts: Big Shoulders Black, IBM Plex Sans Condensed, S
 
 **Font licences:** OFL fonts allow any use but cannot be sold alone. 'Personal use' fonts are not for client work. A desktop licence does not cover websites or apps. Adobe Fonts are not for app embedding, and check web terms before using them on a client's site. Apple SF Pro is for Apple mockups, not websites. Send clients PDFs or outlines, not font files. Read the actual licence.
 
+### Font and colour sets
+
+Ready starting points for covers, posts and small brands. Headline font first, then the small font. Contrast was measured on the two colours.
+
+| Headline + small font | Colours | Contrast | Feel |
+|---|---|---|---|
+| Foda Display + Zico Display | #AFD9FF on #572C19 | 8.0 | Retro, high contrast |
+| Amarego + Bachelorette | #18393E on #D4E6AA | 9.3 | Fresh, elegant |
+| Piquant + Della Robbia | #102880 on #FFB2D3 | 7.7 | Playful, curly |
+| Shrikhand + Buffalo | #5E0032 on #E9A2E4 | 7.1 | Bold, sweet |
+| Calgary + Abramo | #E7E2C5 on #2C4693 | 6.7 | Calm, refined |
+| Arsenica + Charlevoix | #5A0113 on #81AEE9 | 6.3 | Editorial |
+| Rotterin + Antic | #BFD5E8 on #8E1825 | 6.0 | Friendly script |
+| Capitaly Script + CMU Serif | #105631 on #FFC2E1 | 5.9 | Vintage sign |
+| Bernoru + Amoresa | #AFD9FF on #9B1D1E | 5.5 | Heavy with a soft script |
+| Batangas + Birthstone | #FEF7E4 on #007A3F | 5.1 | Clean, natural |
+| Brodille + Mr Dafoe | #E5EE58 on #2386E6 | 3.0 | Sporty; large text only |
+| Arnolde Script + Balgin | #E2F67B on #9679D5 | 3.0 | Loud; very large text only |
+
+- Pattern: one font with character for a few words, one quiet font for the rest, one light and one dark colour. Swap which colour is the background.
+- Popular soft pairs that fail for text: #E6F1FA with #B9C255 (1.7), #FFF0B9 with #C5DCEA (1.2), #5FA4DB with #E9F3FC (2.4). Use them for shapes and add a dark text colour.
+- Festive pairs: Amerosa + Perandory SemiCondensed, AC Cyberella + Inclusive Sans, Luxurious Script + Poppins, Handsome + Imbue. Put them on tartan, stripes, crumpled paper or a gift tag.
+- Several of these fonts are paid or only available inside a design app. Check the licence or pick a similar free one.
+
 ## Grids
 
 | Grid | Use for |
@@ -414,6 +438,11 @@ Order: idea, sketches, logo, lockups, colour, type, graphics, applications.
 - Story and Reel: 1080x1920. Keep text out of about the top 14%, bottom 35% and 6% each side. The profile grid shows the middle 1080x1440 of a Reel cover.
 - One idea per slide: very big words plus one short line.
 - Formats that work: magazine-style cover, moodboard, annotated screenshot, small visual guide with palettes or checklists.
+- **Make people keep swiping:** a cover that says the opposite ("this is not for you"), then one short line per slide and a surprise. Pay it off with something useful.
+- **Comparison post:** one image split by a thin line, a label on each side, small handwritten notes with dashed arrows to the exact difference.
+- **Annotated photo:** photo on one side, two or three short tilted notes with looping arrows on the other.
+- **Tactile extras:** keychain with charms, silver tray with lace, letter beads, denim stars, paper clip, tag with string. Use one kind per design.
+- **Sale ideas that are not a sale graphic:** a person holding the offer as a sign, a flat lay of printed cards, a tear-off street flyer, the offer as a magazine cover, hands taping up a poster.
 - Give each post one job: **discovery** (stop the scroll), **trust** (proof, behind the scenes) or **conversion** (offer and clear next step).
 
 ## Practice and hand drawing

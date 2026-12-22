@@ -14,7 +14,7 @@ It asks which style you want first, designs with clear rules, then checks its ow
 | Principles | 14 design principles, Japanese aesthetics, composition and perception |
 | Styles | Current trends and classic graphic styles, with when to use each |
 | Colour | Basics, softer alternatives to pure colours, gradients, ready combinations |
-| Type | What each font family says, pairings, licence basics |
+| Type | What each font family says, pairings, 12 font and colour sets with measured contrast, licence basics |
 | Layout | Grid systems and textures |
 | Interface | States, spacing, focus, reduced motion, free accessibility checkers |
 | Brand | Logo versions, optical fixes, brand guides, rebrand questions |
