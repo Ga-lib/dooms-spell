@@ -1,3 +1,5 @@
+![Dooms Spell: a design skill for AI assistants](assets/preview.png)
+
 # Dooms Spell
 
 A design skill for AI assistants. It helps with websites, app screens, posters, slides, social posts, packaging, logos and brand identity.
